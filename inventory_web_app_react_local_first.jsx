@@ -790,3 +790,21 @@ function ReportsSection({ products, movements, categories }) {
 //   async listProducts() { return fetch('/api/products').then(r=>r.json()); },
 //   async upsertProduct(p) { return fetch('/api/products' + (p.id?`/${p.id}`:''), { method: p.id?'PUT':'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(p) }).then(r=>r.json()); },
 // };
+{
+  "name": "inventory-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-react": "^4.0.0"
+  }
+}
